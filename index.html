@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>C.E.S.</title>
+
+    <link rel="icon" type="image/่jpg" href="currency_exchange/currency_exchange(2).jpg">
+    <link rel="stylesheet" href="topbar.css">
+    <link rel="stylesheet" href="main-menu-card.css">
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            background-color: #f2f2f2 !important;
+            font-family: Arial;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <div class="logo" onclick="goHome()">
+            <span class="short">CES</span>
+            <span class="full">Currency Exchange Service</span>
+        </div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+    <div class="main-menu-card">
+        <div class="menu-list">
+            <img class="currency_exchange-logo" src="currency_exchange/currency_exchange(2).jpg" alt="currency_exchange-logo">
+            <h1>Currency Exchange Service</h1>
+
+            <button onclick="goE-wallet()">E-wallet</button>
+            <button onclick="goCash()">Cash</button>
+        </div>
+    </div>
+
+<script src="topbar_script.js"></script>
+<script src="main-menu-card_script.js"></script>
+</body>
+</html>

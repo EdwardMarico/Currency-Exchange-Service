@@ -1,0 +1,45 @@
+.currency_exchange-logo {
+  display: block;
+  margin: auto;
+  border-radius: 15px;
+  width: 100px;
+  height: auto;
+
+}
+
+.main-menu-card {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-list {
+  width: 360px;
+  padding: 15px;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+button {
+  width: 100%;
+  font-size: 23px;
+  border-radius: 10px;
+  border: none;
+  background-color: #191919;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 50px;
+  padding: 0 15px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: gray;
+}
+
+button:active {
+  transform: scale(0.96);
+}

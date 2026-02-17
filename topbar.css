@@ -1,0 +1,47 @@
+.topbar {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  margin-left: -15px;
+  font-size: 15px;
+  font-weight: bold;
+  border: 3px solid white;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.logo .full {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .logo .short {
+    display: none;
+  }
+
+  .logo .full {
+    display: inline;
+  }
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+}
+
+.menu a {
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: lightblue
+}
